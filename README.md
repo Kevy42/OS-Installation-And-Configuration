@@ -24,7 +24,7 @@
     cat /proc/crypto
     ```
 
-3. Regenerate GRUB configuration
+    Regenerate GRUB configuration
     ```
     sudo update-grub
     ```
